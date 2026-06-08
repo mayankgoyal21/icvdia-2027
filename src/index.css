@@ -1,0 +1,22 @@
+/* src/index.css */
+html {
+  /* This one line creates the magic gliding effect! */
+  scroll-behavior: smooth; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* This ensures the navbar doesn't cover section titles when scrolling */
+section {
+  scroll-margin-top: 70px; 
+}
+
+/* A nice hover effect for our buttons and links */
+a {
+  transition: all 0.3s ease;
+}
